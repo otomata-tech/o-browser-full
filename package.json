@@ -15,7 +15,7 @@
   "dependencies": {
     "@rrweb/record": "^2.0.0-alpha.20",
     "playwright-core": "^1.49.1",
-    "ws": "^8.19.0"
+    "ws": "^8.21.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
