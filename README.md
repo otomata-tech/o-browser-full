@@ -1,5 +1,7 @@
 # o-browser-full
 
+> **⚠️ Archived / decommissioned (2026-06-29).** This self-hosted remote-Chrome service is **no longer used in Otomata production**: server-side browser automation runs on the **hosted [Browserbase](https://www.browserbase.com)** substrate (cf. `oto-backend`). Local browser automation is covered by the kept lib **[`o-browser`](https://github.com/otomata-tech/o-browser)**, consolidated as the local-CLI browser tooling. This repo stays **read-only for reference** — it remains re-hostable as a sovereign self-hosted alternative, but we don't run one and it isn't maintained.
+
 The full local browser stack: stealth Chrome + Xvfb + VNC viewer + CDP proxy + session recording (rrweb + HAR + screencast). Wraps everything needed to drive a real Chrome from another process (Playwright via CDP) or a human (via VNC), without instrumentation that fingerprints as a bot.
 
 Sister project of [`o-browser`](https://github.com/otomata-tech/o-browser), the lightweight Python client lib. Use `o-browser` when a local Chrome on your machine is enough; use `o-browser-full` when you need a stable container, recordings, persistent profiles for sites that fight bots (banking, fintech), or remote/VNC access.
